@@ -1,16 +1,14 @@
-## Hi there 👋
+Hello everyone, I'm Nicolas, creator of Voltyx
 
-<!--
-**Voltyx517/Voltyx517** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I've been a programmer for over 2 years and on Discord for over 2 years.
 
-Here are some ideas to get you started:
+I currently live in Argentina but will be moving to Spain soon.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've already told you about myself, now I want to tell you about Voltyx, my company and community.
+I want Voltyx to be a company/community where I and you can upload tools, code (Python, Node.js, HTML, etc.).
+I hope Voltyx becomes a huge community of programmers, a place where new and old programmers can coexist peacefully.
+That's all for now. I'll be uploading my Discord and website soon. For now, here are my social media links so you can stay tuned.
+
+Instagram: nicolass.ffx
+Tiktok:youngbrezzy081
+Bay
